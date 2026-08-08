@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Mars Photos</string>
+    <string name="loading_failed">Gagal memuat data. Periksa koneksi internet Anda.</string>
+    <string name="loading_animation_desc">Sedang memuat foto Mars</string>
+    <string name="broken_image_desc">Gagal memuat gambar</string>
+</resources>
